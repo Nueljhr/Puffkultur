@@ -1,2 +1,2 @@
-# Odins-Project-Full-Stack-
-Html CSS Js Rust
+# Puffkultur
+Journey to Full Stack
